@@ -1,0 +1,1603 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رضا الكبابجي | Reda El Kababgy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FAF6EF;
+  --cream-2:#F3ECDF;
+  --paper:#FFFDF9;
+  --line:#E3D5BC;
+  --line-soft:#ECE2CC;
+  --brown-900:#2E2015;
+  --brown-800:#3D2A1B;
+  --brown-700:#4F3620;
+  --brown-500:#7A5730;
+  --brown-300:#B08D5F;
+  --gold:#A9793E;
+  --gold-light:#C9A876;
+  --muted:#8A7A63;
+  --ok:#4B6C4F;
+  --ok-bg:#E7EEE4;
+  --warn:#93672B;
+  --warn-bg:#F3E7CE;
+  --info:#3E5A73;
+  --info-bg:#E4EBF0;
+  --danger:#8C3B34;
+  --danger-bg:#F1E1DF;
+  --shadow-soft:0 2px 14px rgba(46,32,21,.06);
+  --shadow-lift:0 10px 34px rgba(46,32,21,.12);
+  --serif:'Amiri', Georgia, serif;
+  --sans:'Cairo','Segoe UI',Arial,sans-serif;
+}
+body.dark{
+  --cream:#1B140D;
+  --cream-2:#211910;
+  --paper:#241C13;
+  --line:#3A2C1C;
+  --line-soft:#332619;
+  --brown-900:#F5EEE0;
+  --brown-800:#EFE4CE;
+  --brown-700:#E2D2AF;
+  --brown-500:#C9A876;
+  --brown-300:#8A6C42;
+  --muted:#A08F73;
+  --ok-bg:#24301F;
+  --warn-bg:#332711;
+  --info-bg:#1B2733;
+  --danger-bg:#2E1D1A;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--cream);
+  color:var(--brown-900);
+  font-family:var(--sans);
+  -webkit-font-smoothing:antialiased;
+}
+a{text-decoration:none;color:inherit}
+button{font-family:inherit;cursor:pointer}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.icon{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.h-serif{font-family:var(--serif)}
+.eyebrow{
+  display:block;
+  font-size:12px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--gold);
+  font-weight:800;
+  margin-bottom:8px;
+}
+.rule{width:52px;height:1px;background:var(--gold);margin:0 auto 12px}
+.navbar{
+  position:sticky;
+  top:0;
+  z-index:50;
+  background:rgba(250,246,239,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+body.dark .navbar{background:rgba(27,20,13,.94)}
+.navbar .wrap{
+  height:96px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.brandmark{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  cursor:pointer;
+}
+.logo-img{
+  width:65px;
+  height:65px;
+  border-radius:50%;
+  object-fit:cover;
+  border:1px solid var(--gold-light);
+  background:var(--paper);
+}
+.brand-text{line-height:1.15}
+.brand-text .ar{
+  font-family:var(--serif);
+  font-size:26px;
+  font-weight:700;
+  color:var(--brown-800);
+}
+.brand-text .en{
+  font-size:11px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--muted);
+}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.iconbtn{
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  border:1px solid var(--line);
+  background:var(--paper);
+  color:var(--brown-700);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:.2s;
+}
+.iconbtn:hover{color:var(--gold);border-color:var(--gold)}
+.chip{
+  display:flex;
+  align-items:center;
+  gap:7px;
+  padding:8px 14px;
+  border-radius:30px;
+  border:1px solid var(--line);
+  background:var(--paper);
+  color:var(--brown-700);
+  font-size:13px;
+  font-weight:700;
+}
+.cart-btn{position:relative}
+.cart-count{
+  position:absolute;
+  top:-6px;
+  left:-6px;
+  width:18px;
+  height:18px;
+  border-radius:50%;
+  background:var(--brown-800);
+  color:var(--cream);
+  font-size:10px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:800;
+}
+.hero {
+  position: relative;
+  overflow: hidden;
+  color: #F7EFE1;
+  text-align: center;
+  background:
+    linear-gradient(180deg, rgba(20, 14, 8, .58), rgba(20, 14, 8, .86)),
+    url("images/background.png") center/cover no-repeat;
+  padding: 130px 0 110px;
+}
+.hero-logo {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid rgba(201, 168, 118, .7);
+  box-shadow: 0 12px 45px rgba(0, 0, 0, .24);
+}
+.hero h1 {
+  font-family: var(--serif);
+  font-size: 36px;
+  color: var(--gold-light);
+  font-weight: 400;
+  margin: 0 0 12px;
+  letter-spacing: .05em;
+}
+.hero .tagline {
+  font-family: var(--serif);
+  font-size: 46px;
+  color: #F7EFE1;
+  margin: 0 0 34px;
+}
+.hero-cta{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:18px 56px;
+  border:2px solid rgba(247,239,225,.55);
+  color:#F7EFE1;
+  background:transparent;
+  border-radius:4px;
+  font-size:18px;
+  font-weight:800;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  transition:.25s;
+}
+.hero-cta:hover{
+  background:#F7EFE1;
+  color:#2E2015;
+  border-color:#F7EFE1;
+}
+.info-strip{border-bottom:1px solid var(--line)}
+.info-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+}
+.info-cell{
+  padding:34px 24px;
+  text-align:center;
+  border-inline-start:1px solid var(--line);
+}
+.info-cell:first-child{border-inline-start:none}
+.info-cell .icon{color:var(--gold);margin-bottom:10px}
+.info-cell h4{
+  margin:0 0 7px;
+  font-size:13px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--brown-700);
+}
+.info-cell p{
+  margin:0;
+  color:var(--muted);
+  font-size:13.5px;
+  line-height:2.2;
+}
+.section{padding:64px 0}
+.section-head{text-align:center;margin-bottom:42px}
+.section-head h2{
+  margin:0;
+  font-family:var(--serif);
+  font-size:31px;
+  color:var(--brown-800);
+}
+.signature-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(205px,1fr));
+  gap:1px;
+  background:var(--line);
+  border:1px solid var(--line);
+}
+.sig-card{
+  background:var(--paper);
+  text-align:center;
+  padding:30px 20px;
+  transition:.25s;
+}
+.sig-card:hover{background:var(--cream-2)}
+.sig-plate{
+  width:92px;
+  height:92px;
+  margin:0 auto 16px;
+  border-radius:50%;
+  border:1px solid var(--line);
+  overflow:hidden;
+  background:var(--cream);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.sig-plate img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.sig-card h5{
+  margin:0 0 6px;
+  font-size:15px;
+  color:var(--brown-800);
+}
+.sig-card .price{
+  font-size:13px;
+  color:var(--gold);
+  font-weight:800;
+}
+.footer{
+  background:var(--brown-900);
+  color:#D9CBB4;
+  padding:54px 0 0;
+  margin-top:20px;
+}
+body.dark .footer{background:#100B06}
+.footer-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:32px;
+  padding-bottom:36px;
+  border-bottom:1px solid rgba(217,203,180,.15);
+}
+.footer h4{
+  color:var(--gold-light);
+  font-size:12px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  margin:0 0 14px;
+}
+.footer p,.footer a{
+  font-size:13.5px;
+  line-height:2.4;
+  color:#C9B99D;
+}
+.footer-bottom{
+  text-align:center;
+  padding:22px 0;
+  font-size:12px;
+  color:#8A7A61;
+}
+.footer-bottom a{
+  color:#C9A876;
+  margin:0 10px;
+}
+.page-head{padding:44px 0 8px}
+.page-head h1{
+  margin:0;
+  font-family:var(--serif);
+  font-size:34px;
+  color:var(--brown-800);
+}
+.page-sub{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  flex-wrap:wrap;
+  color:var(--muted);
+  margin:14px 0 28px;
+  font-size:13.5px;
+}
+.link-edit{
+  color:var(--gold);
+  font-weight:800;
+  border-bottom:1px solid var(--gold);
+}
+.search-wrap{position:relative;margin-bottom:26px}
+.search-wrap .icon{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  inset-inline-start:16px;
+  color:var(--muted);
+  width:18px;
+  height:18px;
+}
+.search-input{
+  width:100%;
+  padding:14px 44px;
+  border:1px solid var(--line);
+  background:var(--paper);
+  color:var(--brown-900);
+  border-radius:10px;
+  font-size:14.5px;
+  font-family:inherit;
+}
+.search-input:focus{outline:none;border-color:var(--gold)}
+.cat-row{
+  display:flex;
+  gap:10px;
+  overflow-x:auto;
+  padding:4px 0 30px;
+}
+.cat-pill{
+  white-space:nowrap;
+  padding:10px 20px;
+  border-radius:2px;
+  border:1px solid var(--line);
+  background:var(--paper);
+  color:var(--brown-700);
+  font-size:13px;
+  font-weight:800;
+}
+.cat-pill.active{
+  background:var(--brown-800);
+  border-color:var(--brown-800);
+  color:var(--cream);
+}
+body.dark .cat-pill.active{
+  background:var(--gold);
+  border-color:var(--gold);
+  color:#2E2015;
+}
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+  gap:22px;
+  padding-bottom:74px;
+}
+.item-card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:22px;
+  box-shadow:var(--shadow-soft);
+  display:flex;
+  flex-direction:column;
+  transition:.25s;
+}
+.item-card:hover{
+  transform:translateY(-2px);
+  box-shadow:var(--shadow-lift);
+}
+.item-top{
+  display:flex;
+  gap:16px;
+  margin-bottom:15px;
+}
+.item-plate{
+  width:110px; 
+  height:110px; 
+  border-radius:50%;
+  border:1px solid var(--line);
+  overflow:hidden;
+  background:var(--cream);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+}
+.item-plate img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.item-plate .icon{color:var(--brown-500);width:32px;height:32px;} 
+.item-name{
+  margin:0;
+  color:var(--brown-800);
+  font-size:20px; 
+  font-weight:800;
+}
+.item-name-sub{
+  margin:2px 0 0;
+  color:var(--muted);
+  font-size:14px;
+}
+.badge-best{
+  display:inline-block;
+  margin-top:7px;
+  padding:3px 9px;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  border-radius:2px;
+}
+.size-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-bottom:16px;
+}
+.size-btn{
+  padding:7px 12px;
+  border:1px solid var(--line);
+  background:var(--cream);
+  color:var(--brown-700);
+  border-radius:2px;
+  font-size:12px;
+  font-weight:800;
+}
+.size-btn.active{
+  background:var(--brown-800);
+  border-color:var(--brown-800);
+  color:var(--cream);
+}
+body.dark .size-btn.active{
+  background:var(--gold);
+  border-color:var(--gold);
+  color:#2E2015;
+}
+.item-bottom{
+  margin-top:auto;
+  margin-bottom:14px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.price-tag{
+  color:var(--brown-800);
+  font-size:21px;
+  font-weight:900;
+}
+.price-tag small{
+  font-size:12px;
+  color:var(--muted);
+  margin-inline-start:4px;
+}
+.qty-box{
+  display:flex;
+  align-items:center;
+  border:1px solid var(--line);
+  border-radius:2px;
+}
+.qty-box button{
+  background:none;
+  border:none;
+  padding:7px 12px;
+  color:var(--brown-700);
+}
+.qty-box .icon{width:15px;height:15px}
+.qty-box span{
+  width:26px;
+  text-align:center;
+  font-size:13px;
+  font-weight:800;
+}
+.btn-primary{
+  width:100%;
+  padding:13px;
+  border-radius:2px;
+  border:none;
+  background:var(--brown-800);
+  color:var(--cream);
+  font-size:13.5px;
+  font-weight:800;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  transition:.2s;
+}
+.btn-primary:hover{background:var(--brown-700)}
+.btn-primary.added{background:var(--ok)}
+body.dark .btn-primary{
+  background:var(--gold);
+  color:#2E2015;
+}
+.btn-outline{
+  padding:14px;
+  border-radius:2px;
+  border:1px solid var(--brown-800);
+  background:transparent;
+  color:var(--brown-800);
+  font-weight:800;
+  font-size:13.5px;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+}
+.btn-gold{
+  padding:14px;
+  border-radius:2px;
+  border:none;
+  background:var(--gold);
+  color:white;
+  font-weight:800;
+  font-size:13.5px;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+}
+.btn-gold:hover{background:var(--brown-700)}
+.btns-row{display:flex;gap:12px}
+.btns-row>*{flex:1}
+.ticket{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:10px;
+  overflow:hidden;
+}
+.cart-line{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  padding:18px 22px;
+  border-bottom:1px dashed var(--line);
+  flex-wrap:wrap;
+}
+.cart-line:last-child{border-bottom:none}
+.cart-line .name{
+  color:var(--brown-800);
+  font-weight:800;
+  font-size:14.5px;
+}
+.cart-line .linetotal{
+  color:var(--gold);
+  font-size:13px;
+  font-weight:800;
+  margin-top:4px;
+}
+.remove-btn{
+  display:flex;
+  align-items:center;
+  gap:5px;
+  background:none;
+  border:none;
+  color:var(--danger);
+  font-size:12.5px;
+  font-weight:800;
+}
+.remove-btn .icon{width:16px;height:16px}
+.total-strip{
+  margin:26px 0;
+  padding:24px 26px;
+  border-radius:10px;
+  background:var(--brown-900);
+  color:var(--cream);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.total-strip .label{
+  font-size:13px;
+  text-transform:uppercase;
+  letter-spacing:.1em;
+  opacity:.75;
+}
+.total-strip .amount{
+  font-family:var(--serif);
+  font-size:30px;
+  font-weight:700;
+}
+.empty-state{
+  text-align:center;
+  padding:90px 20px;
+  color:var(--muted);
+}
+.empty-state .icon{
+  width:44px;
+  height:44px;
+  margin-bottom:18px;
+  color:var(--brown-300);
+}
+.field-label{
+  display:block;
+  margin-bottom:8px;
+  font-size:12px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--brown-700);
+  font-weight:800;
+}
+.input-box{
+  width:100%;
+  padding:14px 16px;
+  margin-bottom:22px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:var(--paper);
+  color:var(--brown-900);
+  font-size:15px;
+  font-family:inherit;
+}
+.input-box:focus{outline:none;border-color:var(--gold)}
+textarea.input-box{resize:vertical}
+.summary-box{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:6px 22px;
+  margin:26px 0;
+}
+.summary-row{
+  display:flex;
+  justify-content:space-between;
+  gap:18px;
+  padding:14px 0;
+  border-bottom:1px dashed var(--line);
+  font-size:14px;
+}
+.summary-row:last-child{border-bottom:none}
+.modal-overlay{
+  position:fixed;
+  inset:0;
+  z-index:200;
+  background:rgba(20,14,8,.72);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+.modal-box{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:38px 32px;
+  width:100%;
+  max-width:390px;
+  text-align:center;
+  box-shadow:var(--shadow-lift);
+}
+.icon-circle{
+  width:56px;
+  height:56px;
+  border-radius:50%;
+  border:1px solid var(--gold-light);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:0 auto 18px;
+  color:var(--gold);
+}
+.modal-box h3{
+  font-family:var(--serif);
+  font-size:20px;
+  color:var(--brown-800);
+  margin:0 0 8px;
+}
+.modal-box p{
+  margin:0 0 18px;
+  color:var(--muted);
+  font-size:13px;
+}
+.modal-box input{
+  width:100%;
+  padding:15px;
+  margin-bottom:18px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:var(--cream);
+  color:var(--brown-900);
+  text-align:center;
+  font-size:24px;
+  font-weight:900;
+}
+.confirm-icon{
+  width:70px;
+  height:70px;
+  margin:0 auto 22px;
+  border-radius:50%;
+  border:1px solid var(--ok);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:var(--ok);
+}
+.confirm-icon .icon{width:30px;height:30px}
+.dash-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:14px;
+  padding:26px 0;
+  border-bottom:1px solid var(--line);
+  margin-bottom:26px;
+}
+.dash-header h1{
+  margin:0;
+  font-family:var(--serif);
+  color:var(--brown-800);
+  font-size:26px;
+}
+.filters-row{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:22px;
+}
+.order-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+  gap:18px;
+  padding-bottom:60px;
+}
+.order-card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:18px 20px;
+}
+.oc-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  margin-bottom:10px;
+}
+.oc-id{
+  font-weight:900;
+  color:var(--brown-800);
+  font-size:14px;
+}
+.oc-time{
+  color:var(--muted);
+  font-size:11px;
+}
+.status-pill{
+  padding:4px 11px;
+  border-radius:2px;
+  font-size:10.5px;
+  font-weight:900;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+}
+.st-pending{background:var(--warn-bg);color:var(--warn)}
+.st-accepted{background:var(--info-bg);color:var(--info)}
+.st-preparing{background:var(--warn-bg);color:var(--warn)}
+.st-ready{background:var(--ok-bg);color:var(--ok)}
+.st-completed{background:var(--line-soft);color:var(--muted)}
+.st-cancelled{background:var(--danger-bg);color:var(--danger)}
+.oc-table{
+  color:var(--brown-800);
+  font-size:18px;
+  font-weight:900;
+  margin:6px 0;
+}
+.oc-items{
+  color:var(--brown-700);
+  font-size:13px;
+  max-height:110px;
+  overflow:auto;
+  line-height:1.9;
+}
+.oc-notes{
+  background:var(--cream);
+  color:var(--muted);
+  padding:8px 10px;
+  border-radius:6px;
+  font-size:12px;
+  font-style:italic;
+  margin-top:8px;
+}
+.oc-total{
+  color:var(--gold);
+  font-weight:900;
+  margin:10px 0;
+  font-size:15px;
+}
+.action-btn{
+  color:white;
+  border:none;
+  border-radius:2px;
+  padding:8px 13px;
+  margin:3px 4px 0 0;
+  font-size:11.5px;
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:.03em;
+}
+.login-screen{
+  min-height:100vh;
+  background:var(--brown-900);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+.kitchen-body{
+  min-height:100vh;
+  padding:34px 20px;
+  background:#1A140D;
+}
+.kitchen-title{
+  text-align:center;
+  margin-bottom:34px;
+}
+.kitchen-title h1{
+  margin:4px 0 0;
+  font-family:var(--serif);
+  color:#F3E9D4;
+  font-size:28px;
+}
+.k-grid{
+  max-width:1300px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(270px,1fr));
+  gap:20px;
+}
+.k-card{
+  background:#241A10;
+  border:1px solid #3D2E1C;
+  border-inline-start:3px solid var(--warn);
+  border-radius:8px;
+  padding:18px 20px;
+  color:#EEE3CC;
+}
+.k-card.st-accepted{border-inline-start-color:#5B8AAE}
+.k-card.st-preparing{border-inline-start-color:#C98A3A}
+.k-top{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:12px;
+}
+.k-table{
+  font-size:22px;
+  font-weight:900;
+}
+.k-time{
+  font-size:11px;
+  opacity:.6;
+}
+.k-items{
+  font-size:15px;
+  line-height:2;
+  margin-bottom:10px;
+}
+.k-notes{
+  background:#2E2213;
+  padding:8px 10px;
+  border-radius:6px;
+  font-size:12.5px;
+  font-style:italic;
+  margin-bottom:10px;
+}
+.k-status{
+  text-align:center;
+  color:var(--gold-light);
+  border-top:1px dashed #3D2E1C;
+  padding-top:10px;
+  font-size:11px;
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:.12em;
+}
+.admin-form{
+  display:grid;
+  gap:12px;
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  background:var(--paper);
+  border:1px solid var(--line);
+  padding:22px;
+  border-radius:10px;
+  margin-bottom:30px;
+}
+.admin-form input,.admin-form select{
+  padding:11px 12px;
+  border:1px solid var(--line);
+  border-radius:6px;
+  background:var(--cream);
+  color:var(--brown-900);
+  font-family:inherit;
+}
+.admin-item-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:8px;
+  padding:12px 16px;
+  margin-bottom:8px;
+}
+.admin-item-row .name{
+  color:var(--brown-800);
+  font-weight:900;
+  font-size:14px;
+}
+.admin-item-row .meta{
+  color:var(--muted);
+  font-size:11.5px;
+  margin-top:2px;
+}
+.qr-box{
+  text-align:center;
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:30px;
+  margin-top:30px;
+}
+.qr-box img{
+  margin:16px auto 0;
+  border:1px solid var(--line);
+  border-radius:8px;
+}
+.wa-float{
+  position:fixed;
+  bottom:26px;
+  inset-inline-start:26px;
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  background:var(--brown-800);
+  color:var(--cream);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:var(--shadow-lift);
+  z-index:60;
+  border:1px solid var(--gold-light);
+}
+@media(max-width:700px){
+  .wrap{padding:0 16px}
+  .navbar .wrap{height:80px}
+  .brand-text .en{display:none}
+  .brand-text .ar{font-size:22px}
+  .logo-img{width:54px;height:54px}
+  .chip{display:none}
+  
+  .hero { padding: 90px 0 70px; }
+  .hero-logo { width: 140px; height: 140px; }
+  .hero h1 { font-size: 26px; }
+  .hero .tagline { font-size: 32px; }
+  .hero-cta { padding: 16px 40px; font-size: 16px; }
+  
+  .info-cell{border-inline-start:none;border-top:1px solid var(--line)}
+  .info-cell:first-child{border-top:none}
+  .page-head h1{font-size:28px}
+  .menu-grid{grid-template-columns:1fr}
+  .btns-row{flex-direction:column}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="modal-root"></div>
+
+<script>
+const ICON = {
+  clock:`<svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>`,
+  pin:`<svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>`,
+  phone:`<svg class="icon" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>`,
+  bag:`<svg class="icon" viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>`,
+  search:`<svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>`,
+  plus:`<svg class="icon" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>`,
+  minus:`<svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/></svg>`,
+  trash:`<svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>`,
+  check:`<svg class="icon" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>`,
+  lock:`<svg class="icon" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="1.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>`,
+  seat:`<svg class="icon" viewBox="0 0 24 24"><path d="M6 10V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4"/><path d="M4 10h16l-1 10H5L4 10z"/></svg>`,
+  chef:`<svg class="icon" viewBox="0 0 24 24"><path d="M7 21h10M9 21v-6M15 21v-6M6 10a3 3 0 1 1 1.2-5.8A3.5 3.5 0 0 1 12 3a3.5 3.5 0 0 1 4.8 1.2A3 3 0 1 1 18 10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/></svg>`,
+  skewer:`<svg class="icon" viewBox="0 0 24 24"><path d="M4 20L20 4"/><circle cx="8" cy="16" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="16" cy="8" r="2"/></svg>`,
+  bowl:`<svg class="icon" viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M9 11a3 3 0 0 1 6 0"/></svg>`,
+  bread:`<svg class="icon" viewBox="0 0 24 24"><path d="M4 13c0-5 3.5-9 8-9s8 4 8 9-3.5 6-8 6-8-1-8-6z"/></svg>`,
+  leaf:`<svg class="icon" viewBox="0 0 24 24"><path d="M5 19c9 1 14-4 14-14C9 5 5 10 5 19z"/><path d="M5 19c1-4 4-8 9-10"/></svg>`,
+  pot:`<svg class="icon" viewBox="0 0 24 24"><path d="M4 10h16l-1 8a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2l-1-8z"/><path d="M2 10h20M8 10V6M16 10V6"/></svg>`,
+  moon:`<svg class="icon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>`,
+  sun:`<svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>`,
+  globe:`<svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>`,
+  gear:`<svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.2-1.6l2-1.5-2-3.4-2.3.9a7 7 0 0 0-2.8-1.6L13.3 2h-2.6l-.4 2.8a7 7 0 0 0-2.8 1.6l-2.3-.9-2 3.4 2 1.5A7 7 0 0 0 5 12c0 .5 0 1.1.2 1.6l-2 1.5 2 3.4 2.3-.9a7 7 0 0 0 2.8 1.6l.4 2.8h2.6l.4-2.8a7 7 0 0 0 2.8-1.6l2.3.9 2-3.4-2-1.5c.1-.5.2-1.1.2-1.6z"/></svg>`
+};
+function I(name){return ICON[name]||ICON.skewer}
+function plateContent(item){
+  if(item.img){
+    return `<img src="${item.img}" alt="${item.ar}" loading="lazy" onerror="this.parentElement.innerHTML=I('${item.icon||'skewer'}')">`;
+  }
+  return I(item.icon||'skewer');
+}
+
+const CATEGORIES=[
+  {id:'main',ar:'أطباق رئيسية',en:'Main Dishes'},
+  {id:'sides',ar:'أطباق جانبية',en:'Side Dishes'},
+  {id:'tajines',ar:'طواجن',en:'Tajines'},
+  {id:'soups',ar:'شوربة ومقبلات',en:'Soups & Appetizers'},
+  {id:'sandwiches',ar:'سندوتشات',en:'Sandwiches'}
+];
+
+const DEFAULT_MENU=[
+  {id:'veal_chops',category:'main',ar:'ريش بتلو',en:'Veal Chops',icon:'skewer',img:'images/veal chops.png',best:true,sizes:[{label:'1 كجم',price:1400},{label:'1/3',price:525},{label:'1/2',price:700},{label:'3/4',price:1050}]},
+  {id:'kabab',category:'main',ar:'كباب',en:'Kabab',icon:'skewer',img:'images/kabab.png',best:true,sizes:[{label:'1 كجم',price:1200},{label:'1/4',price:300},{label:'1/3',price:450},{label:'1/2',price:600},{label:'3/4',price:900}]},
+  {id:'liver',category:'main',ar:'كبدة',en:'Liver',icon:'skewer',img:'images/liver.png',sizes:[{label:'1 كجم',price:1200},{label:'1/4',price:300},{label:'1/3',price:450},{label:'1/2',price:600},{label:'3/4',price:900}]},
+  {id:'kofta',category:'main',ar:'كفتة',en:'Kofta',icon:'skewer',img:'images/kofta.png',best:true,sizes:[{label:'1 كجم',price:980},{label:'1/4',price:245},{label:'1/3',price:327},{label:'1/2',price:490},{label:'3/4',price:735}]},
+  {id:'tarab',category:'main',ar:'طرب',en:'Grilled Kofta Wrapped',icon:'skewer',img:'images/grilled gofta wraped.png',sizes:[{label:'1 كجم',price:1200},{label:'1/4',price:300},{label:'1/3',price:450},{label:'1/2',price:600},{label:'3/4',price:900}]},
+  {id:'mix',category:'main',ar:'مشكل',en:'Mix Grill',icon:'chef',img:'images/mix.png',sizes:[{label:'1 كجم',price:1100},{label:'1/4',price:270},{label:'1/3',price:415},{label:'1/2',price:550},{label:'3/4',price:825}]},
+  {id:'mix_kofta_chicken',category:'main',ar:'مشكل كفتة وفراخ',en:'Mixed Kofta & Chicken',icon:'chef',img:'images/mix chicken and kofta.png',sizes:[{label:'1 كجم',price:890},{label:'1/4',price:225},{label:'1/3',price:300},{label:'1/2',price:445},{label:'3/4',price:675}]},
+  {id:'lamb_chops',category:'main',ar:'ريش ضاني',en:'Lamb Chops',icon:'skewer',img:'images/lamb chops.png',sizes:[{label:'1 كجم',price:1400},{label:'1/3',price:525},{label:'1/2',price:700},{label:'3/4',price:1050}]},
+  {id:'grilled_chicken',category:'main',ar:'فرخة مشوية',en:'Grilled Chicken',icon:'chef',img:'images/grilled chicken.png',best:true,sizes:[{label:'فرخة كاملة',price:360},{label:'نصف فرخة',price:180}]},
+  {id:'mix_kabab_chicken',category:'main',ar:'مشكل كباب وفراخ',en:'Mixed Kabab & Chicken',icon:'chef',img:'images/chicken and kabab.png',sizes:[{label:'1 كجم',price:1000},{label:'1/4',price:250},{label:'1/3',price:375},{label:'1/2',price:500},{label:'3/4',price:750}]},
+  {id:'stuffed_pigeon',category:'main',ar:'حمام محشي',en:'Stuffed Pigeon',icon:'chef',img:'images/stuffed pigeon.png',sizes:[{label:'جوز',price:450},{label:'فرد',price:225}]},
+  {id:'mix_3r',category:'main',ar:'مشكل 3R',en:'Mix 3R',icon:'chef',img:'images/mix 3R.png',sizes:[{label:'1 كجم',price:1050},{label:'1/3',price:375},{label:'1/2',price:525},{label:'3/4',price:700}]},
+  {id:'lamb_shank',category:'main',ar:'موزة ضاني',en:'Lamb Shank',icon:'skewer',img:'images/lamb shank.png',sizes:[{label:'طبق',price:460}]},
+  {id:'sausage',category:'main',ar:'سجق',en:'Sausage',icon:'skewer',img:'images/sausage.png',sizes:[{label:'1 كجم',price:980},{label:'1/4',price:245},{label:'1/3',price:360},{label:'1/2',price:490},{label:'3/4',price:735}]},
+  {id:'gazelle_breast',category:'main',ar:'صدر الغزال',en:'Gazelle Breast',icon:'skewer',img:'images/gazelle breast.png',sizes:[{label:'طبق',price:460}]},
+  {id:'chicken_shish',category:'main',ar:'فراخ شيش',en:'Chicken Shish',icon:'chef',img:'images/chicken shish.png',sizes:[{label:'1 كجم',price:800},{label:'1/4',price:200},{label:'1/3',price:300},{label:'1/2',price:400},{label:'3/4',price:600}]},
+
+  {id:'basmati_rice',category:'sides',ar:'أرز بسمتي',en:'Basmati Rice',icon:'bowl',img:'images/basmati rice.png',sizes:[{label:'طبق',price:50}]},
+  {id:'spaghetti',category:'sides',ar:'مكرونة إسباجيتي',en:'Spaghetti Pasta',icon:'bowl',img:'images/spaghitti.png',sizes:[{label:'طبق',price:50}]},
+  {id:'mombar',category:'sides',ar:'ممبار',en:'Mombar',icon:'bowl',img:'images/mombar.png',sizes:[{label:'طبق',price:75}]},
+  {id:'samosa',category:'sides',ar:'سمبوسة جبنة',en:'Cheese Samosa',icon:'bread',img:'images/cheese samosa.png',sizes:[{label:'طبق',price:50}]},
+  {id:'rice_vermicelli',category:'sides',ar:'أرز بالشعرية',en:'Rice with Vermicelli',icon:'bowl',img:'images/rice.png',sizes:[{label:'طبق',price:40}]},
+  {id:'rice_vermicelli_sauce',category:'sides',ar:'أرز بالشعرية والصلصة',en:'Rice with Vermicelli & Sauce',icon:'bowl',img:'images/rice with sauce.png',sizes:[{label:'طبق',price:40}]},
+
+  {id:'tajin_grape_leaves',category:'tajines',ar:'طاجن كوارع ورق عنب',en:'Plain Okra with Sauce',icon:'pot',img:'images/plain okra.png',sizes:[{label:'طاجن',price:300}]},
+  {id:'tajin_okra_onion',category:'tajines',ar:'طاجن عكاوي بصل',en:'Mix Vegetable with Sauce',icon:'pot',img:'images/mix vegetables.png',sizes:[{label:'طاجن',price:300}]},
+  {id:'tajin_meat_orzo',category:'tajines',ar:'طاجن لحمة لسان عصفور',en:'Order of Peas with Sauce',icon:'pot',img:'images/order of peas.png',sizes:[{label:'طاجن',price:300}]},
+
+  {id:'meat_soup',category:'soups',ar:'شوربة لحمة',en:'Meat Soup',icon:'leaf',img:'images/meat soup.png',sizes:[{label:'كوب',price:30}]},
+  {id:'orzo_soup',category:'soups',ar:'شوربة لسان عصفور',en:'Orzo Soup',icon:'leaf',img:'images/orzo soup.png',sizes:[{label:'كوب',price:30}]},
+  {id:'fries',category:'soups',ar:'بطاطس محمرة',en:'French Fries',icon:'leaf',img:'images/fries.png',best:true,sizes:[{label:'طبق',price:50}]},
+  {id:'salad_set',category:'soups',ar:'طقم سلطة',en:'Salad Set',icon:'leaf',img:'images/salad.png',sizes:[{label:'طبق',price:50}]},
+
+  {id:'sw_kofta_small',category:'sandwiches',ar:'سندوتش كفتة صغير',en:'Small Kofta Sandwich',icon:'bread',img:'images/kofta.png',sizes:[{label:'قطعة',price:80}]},
+  {id:'sw_kofta_medium',category:'sandwiches',ar:'سندوتش كفتة وسط',en:'Medium Kofta Sandwich',icon:'bread',img:'images/kofta.png',sizes:[{label:'قطعة',price:100}]},
+  {id:'sw_kofta_large',category:'sandwiches',ar:'سندوتش كفتة كبير',en:'Large Kofta Sandwich',icon:'bread',img:'images/kofta.png',sizes:[{label:'قطعة',price:125}]},
+  {id:'sw_chicken_shish',category:'sandwiches',ar:'سندوتش فراخ شيش',en:'Chicken Shish Sandwich',icon:'bread',img:'images/chicken shish.png',sizes:[{label:'قطعة',price:100}]},
+  {id:'sw_kabab',category:'sandwiches',ar:'سندوتش كباب',en:'Kabab Sandwich',icon:'bread',img:'images/kabab.png',sizes:[{label:'قطعة',price:130}]},
+  {id:'sw_tarab',category:'sandwiches',ar:'سندوتش طرب',en:'Tarab Sandwich',icon:'bread',img:'images/grilled gofta wraped.png',sizes:[{label:'قطعة',price:130}]},
+  {id:'sw_sausage',category:'sandwiches',ar:'سندوتش سجق',en:'Sausage Sandwich',icon:'bread',img:'images/sausage.png',sizes:[{label:'قطعة',price:100}]},
+  {id:'sw_liver',category:'sandwiches',ar:'سندوتش كبدة',en:'Liver Sandwich',icon:'bread',img:'images/liver.png',sizes:[{label:'قطعة',price:130}]},
+  {id:'sw_kidney',category:'sandwiches',ar:'سندوتش كلاوي',en:'Kidney Sandwich',icon:'bread',img:'images/liver.png',sizes:[{label:'قطعة',price:130}]}
+];
+
+const MENU_VERSION='reda-images-v1';
+if(localStorage.getItem('rk_menu_version')!==MENU_VERSION){
+  localStorage.removeItem('rk_menu');
+  localStorage.setItem('rk_menu_version',MENU_VERSION);
+}
+
+const RESTAURANT={
+  nameAr:'رضا الكبابجي',
+  nameEn:'Reda El Kababgy',
+  hours:'من الساعة ١٢ ظهراً حتى ٢ بعد منتصف الليل',
+  hoursEn:'12:00 PM – 2:00 AM',
+  phones:['064 3102487','0100 6800846','0100 6527575','010 22827993','010 55189970','010 20728492'],
+  branches:[
+    {ar:'الإسماعيلية — شارع شبين الكوم، بجوار جيلاتيليا',en:'Ismailia — Shebin El Kom St., next to Gelatelia'},
+    {ar:'الإسماعيلية — الطريق الدائري، بنزينة شيل آوت',en:'Ismailia — Ring Road, Chill Out Station'}
+  ]
+};
+
+const STR={
+  ar:{
+    tagline:'الطعم اللي بدأ الحكاية',startOrder:'ابدأ الطلب',workingHours:'مواعيد العمل',branches:'عناوين الفروع',phones:'التواصل والحجز',
+    enterTable:'رقم الطاولة',enterTableSub:'من فضلك أدخل رقم الطاولة الخاصة بك لبدء الطلب',tableNumber:'رقم الطاولة',tablePlaceholder:'مثال: ٧',
+    confirm:'تأكيد',cancel:'إلغاء',menu:'قائمة الطعام',search:'ابحث في القائمة...',addToCart:'أضف إلى الطلب',cart:'السلة',
+    yourCart:'مراجعة الطلب',emptyCart:'لم تقم بإضافة أي أصناف بعد',remove:'إزالة',notes:'ملاحظات على الطلب',
+    notesPlaceholder:'مثال: بدون بصل، سلطة إضافية...',total:'الإجمالي',checkout:'إتمام الطلب',sendOrder:'إرسال الطلب إلى الكاشير',
+    orderSent:'تم استلام طلبك',orderSentSub:'سيتم تحضير طلبك الآن، شكراً لاختياركم رضا الكبابجي',orderNumber:'رقم الطلب',
+    estTime:'الوقت التقريبي للتحضير',minutes:'دقيقة',backToMenu:'العودة إلى القائمة',editTable:'تعديل الطاولة',table:'طاولة رقم',
+    cashierLogin:'دخول الكاشير',password:'كلمة المرور',login:'دخول',wrongPass:'كلمة المرور غير صحيحة',dashboard:'لوحة إدارة الطلبات',
+    logout:'تسجيل الخروج',pending:'قيد الانتظار',accepted:'تم القبول',preparing:'قيد التحضير',ready:'جاهز للتقديم',
+    completed:'مكتمل',cancelled:'ملغي',searchTable:'بحث برقم الطاولة',filterStatus:'كل الحالات',kitchen:'شاشة المطبخ',
+    noOrders:'لا توجد طلبات حالياً',currency:'ج.م',adminMenu:'إدارة القائمة',addItem:'إضافة صنف جديد',itemNameAr:'الاسم بالعربية',
+    itemNameEn:'الاسم بالإنجليزية',category:'التصنيف',price:'السعر',sizeLabel:'اسم الحجم',save:'حفظ',qrGen:'إنشاء رمز الطاولة',
+    tableQr:'رمز الاستجابة السريعة',best:'من أشهر أطباقنا',unavailable:'غير متاح حالياً',available:'متاح',accept:'قبول الطلب',
+    markPreparing:'بدء التحضير',markReady:'الطبق جاهز',markCompleted:'إغلاق الطلب',markCancel:'إلغاء الطلب'
+  },
+  en:{
+    tagline:'The taste that started the story',startOrder:'Start Your Order',workingHours:'Working Hours',branches:'Our Branches',phones:'Reservations & Delivery',
+    enterTable:'Table Number',enterTableSub:'Please enter your table number to begin ordering',tableNumber:'Table Number',tablePlaceholder:'e.g. 7',
+    confirm:'Confirm',cancel:'Cancel',menu:'Our Menu',search:'Search the menu...',addToCart:'Add to Order',cart:'Cart',
+    yourCart:'Review Your Order',emptyCart:'You have not added any items yet',remove:'Remove',notes:'Order Notes',
+    notesPlaceholder:'e.g. no onions, extra salad...',total:'Total',checkout:'Checkout',sendOrder:'Send Order to Cashier',
+    orderSent:'Order Received',orderSentSub:'Your order is being prepared. Thank you for choosing Reda El Kababgy.',orderNumber:'Order Number',
+    estTime:'Estimated Preparation Time',minutes:'min',backToMenu:'Back to Menu',editTable:'Change Table',table:'Table',
+    cashierLogin:'Cashier Login',password:'Password',login:'Sign In',wrongPass:'Incorrect password',dashboard:'Order Management',
+    logout:'Sign Out',pending:'Pending',accepted:'Accepted',preparing:'Preparing',ready:'Ready',completed:'Completed',cancelled:'Cancelled',
+    searchTable:'Search by table',filterStatus:'All Statuses',kitchen:'Kitchen Display',noOrders:'No orders at the moment',
+    currency:'EGP',adminMenu:'Menu Management',addItem:'Add New Item',itemNameAr:'Name Arabic',itemNameEn:'Name English',
+    category:'Category',price:'Price',sizeLabel:'Size Label',save:'Save',qrGen:'Generate Table Code',tableQr:'QR Code',
+    best:'Signature Dish',unavailable:'Unavailable',available:'Available',accept:'Accept',markPreparing:'Start Preparing',
+    markReady:'Mark Ready',markCompleted:'Complete',markCancel:'Cancel'
+  }
+};
+function t(k){return STR[state.lang][k]||k}
+
+let state={
+  lang:localStorage.getItem('rk_lang')||'ar',
+  dark:localStorage.getItem('rk_dark')==='1',
+  table:localStorage.getItem('rk_table')||'',
+  cart:JSON.parse(localStorage.getItem('rk_cart')||'[]')
+};
+function saveState(){
+  localStorage.setItem('rk_lang',state.lang);
+  localStorage.setItem('rk_dark',state.dark?'1':'0');
+  localStorage.setItem('rk_table',state.table);
+  localStorage.setItem('rk_cart',JSON.stringify(state.cart));
+}
+const bc=('BroadcastChannel' in window)?new BroadcastChannel('rk_channel'):null;
+const OrderStore={
+  getOrders(){try{return JSON.parse(localStorage.getItem('rk_orders')||'[]')}catch(e){return[]}},
+  saveOrders(o){localStorage.setItem('rk_orders',JSON.stringify(o))},
+  addOrder(order){const o=this.getOrders();o.unshift(order);this.saveOrders(o);if(bc)bc.postMessage({type:'new_order'})},
+  updateStatus(id,status){const o=this.getOrders().map(x=>x.id===id?Object.assign({},x,{status}):x);this.saveOrders(o);if(bc)bc.postMessage({type:'update'})},
+  getMenu(){try{return JSON.parse(localStorage.getItem('rk_menu')||'null')||DEFAULT_MENU}catch(e){return DEFAULT_MENU}},
+  saveMenu(m){localStorage.setItem('rk_menu',JSON.stringify(m));if(bc)bc.postMessage({type:'menu_updated'})}
+};
+let itemUI={};
+function getUI(id){if(!itemUI[id])itemUI[id]={sizeIdx:0,qty:1};return itemUI[id]}
+let menuFilter={cat:'all',search:''};
+let cashierFilter={status:'all',table:''};
+let pollTimer=null;
+
+function getRoute(){
+  const hash=location.hash.replace('#','')||'/';
+  const parts=hash.split('?');
+  return {path:parts[0]||'/',params:new URLSearchParams(parts[1]||'')};
+}
+function navigate(path){location.hash=path}
+window.addEventListener('hashchange',render);
+window.addEventListener('DOMContentLoaded',render);
+
+function addToCart(item,size,qty){
+  const key=item.id+'::'+size.label;
+  const existing=state.cart.find(c=>c.key===key);
+  if(existing)existing.qty+=qty;
+  else state.cart.push({key,id:item.id,ar:item.ar,en:item.en,size:size.label,price:size.price,qty});
+  saveState();
+}
+function cartTotal(){return state.cart.reduce((s,c)=>s+c.price*c.qty,0)}
+function cartCount(){return state.cart.reduce((s,c)=>s+c.qty,0)}
+
+function navbarHtml(){
+  const tableChip=state.table?`<button type="button" class="chip" data-action="open-table-modal">${I('seat')} ${t('table')} ${state.table}</button>`:'';
+  return `
+  <div class="navbar">
+    <div class="wrap">
+      <div class="brandmark" data-action="nav" data-path="/">
+        <img class="logo-img" src="images/logo.jpeg" alt="Reda El Kababgy">
+        <div class="brand-text">
+          <div class="ar">${state.lang==='ar'?RESTAURANT.nameAr:RESTAURANT.nameEn}</div>
+          <div class="en">${state.lang==='ar'?RESTAURANT.nameEn:RESTAURANT.nameAr}</div>
+        </div>
+      </div>
+      <div class="nav-actions">
+        ${tableChip}
+        <button type="button" class="iconbtn" data-action="toggle-lang" title="Language">${I('globe')}</button>
+        <button type="button" class="iconbtn" data-action="toggle-dark" title="Theme">${state.dark?I('sun'):I('moon')}</button>
+        <button type="button" class="iconbtn cart-btn" data-action="nav" data-path="/cart" title="Cart">${I('bag')}${cartCount()>0?`<span class="cart-count">${cartCount()}</span>`:''}</button>
+      </div>
+    </div>
+  </div>`;
+}
+function footerHtml(){
+  return `
+  <div class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div><h4>${t('workingHours')}</h4><p>${state.lang==='ar'?RESTAURANT.hours:RESTAURANT.hoursEn}</p></div>
+        <div><h4>${t('branches')}</h4>${RESTAURANT.branches.map(b=>`<p>${state.lang==='ar'?b.ar:b.en}</p>`).join('')}</div>
+        <div><h4>${t('phones')}</h4>
+          <p style="line-height:2.4;">
+            ${RESTAURANT.phones.map(p=>`<span dir="ltr" style="display:inline-block">${p}</span>`).join(' · ')}
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © ${new Date().getFullYear()} ${state.lang==='ar'?RESTAURANT.nameAr:RESTAURANT.nameEn}
+        <br><a href="#/cashier">Cashier</a> · <a href="#/kitchen">Kitchen</a> · <a href="#/admin">Admin</a>
+      </div>
+    </div>
+  </div>`;
+}
+function waFloatHtml(){
+  const phone=RESTAURANT.phones[1].replace(/\s/g,'');
+  return `<a class="wa-float" href="https://wa.me/2${phone}" target="_blank" title="WhatsApp">${I('phone')}</a>`;
+}
+
+function renderLanding(){
+  const bestItems=DEFAULT_MENU.filter(i=>i.best);
+  return `
+  ${navbarHtml()}
+  <div class="hero">
+    <div class="wrap">
+      <img class="hero-logo" src="images/logo.jpeg" alt="Reda El Kababgy">
+      <h1>${state.lang==='ar'?RESTAURANT.nameEn:RESTAURANT.nameAr}</h1>
+      <p class="tagline">${t('tagline')}</p>
+      <button type="button" class="hero-cta" data-action="start-order">${t('startOrder')}</button>
+    </div>
+  </div>
+  <div class="info-strip">
+    <div class="info-grid">
+      <div class="info-cell">${I('clock')}<h4>${t('workingHours')}</h4><p>${state.lang==='ar'?RESTAURANT.hours:RESTAURANT.hoursEn}</p></div>
+      <div class="info-cell">${I('pin')}<h4>${t('branches')}</h4><p>${RESTAURANT.branches.map(b=>state.lang==='ar'?b.ar:b.en).join('<br>')}</p></div>
+      <div class="info-cell">${I('phone')}<h4>${t('phones')}</h4>
+        <p>${RESTAURANT.phones.slice(0,3).map(p=>`<span dir="ltr" style="display:inline-block">${p}</span>`).join(' · ')}</p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap section">
+    <div class="section-head"><div class="rule"></div><h2>${t('best')}</h2></div>
+    <div class="signature-grid">
+      ${bestItems.map(i=>`
+      <div class="sig-card">
+        <div class="sig-plate">${plateContent(i)}</div>
+        <h5>${state.lang==='ar'?i.ar:i.en}</h5>
+        <div class="price">${Math.min(...i.sizes.map(s=>s.price))} ${t('currency')}</div>
+      </div>`).join('')}
+    </div>
+  </div>
+  ${footerHtml()}
+  ${waFloatHtml()}`;
+}
+
+function filteredMenuItems(){
+  const menu=OrderStore.getMenu();
+  const q=menuFilter.search.trim().toLowerCase();
+  return menu.filter(i=>{
+    if(i.available===false)return false;
+    if(menuFilter.cat!=='all'&&i.category!==menuFilter.cat)return false;
+    if(q&&!(i.ar.includes(q)||i.en.toLowerCase().includes(q)))return false;
+    return true;
+  });
+}
+function itemCardHtml(item){
+  const ui=getUI(item.id);
+  if(ui.sizeIdx>=item.sizes.length)ui.sizeIdx=0;
+  const size=item.sizes[ui.sizeIdx];
+  const name=state.lang==='ar'?item.ar:item.en;
+  const sub=state.lang==='ar'?item.en:item.ar;
+  const sizesHtml=item.sizes.length>1?`
+  <div class="size-row" id="sizes-${item.id}">
+    ${item.sizes.map((s,i)=>`<button type="button" class="size-btn ${i===ui.sizeIdx?'active':''}" data-action="select-size" data-id="${item.id}" data-idx="${i}">${s.label}</button>`).join('')}
+  </div>`:'';
+  return `
+  <div class="item-card">
+    <div class="item-top">
+      <div class="item-plate">${plateContent(item)}</div>
+      <div>
+        <p class="item-name">${name}</p>
+        <p class="item-name-sub">${sub}</p>
+        ${item.best?`<span class="badge-best">${t('best')}</span>`:''}
+      </div>
+    </div>
+    ${sizesHtml}
+    <div class="item-bottom">
+      <span class="price-tag" id="price-${item.id}">${size.price}<small>${t('currency')}</small></span>
+      <div class="qty-box">
+        <button type="button" data-action="qty-minus" data-id="${item.id}">${I('minus')}</button>
+        <span id="qty-${item.id}">${ui.qty}</span>
+        <button type="button" data-action="qty-plus" data-id="${item.id}">${I('plus')}</button>
+      </div>
+    </div>
+    <button type="button" class="btn-primary" id="add-${item.id}" data-action="add-to-cart" data-id="${item.id}">${I('bag')} ${t('addToCart')}</button>
+  </div>`;
+}
+function renderMenuGrid(){
+  const items=filteredMenuItems();
+  return items.length?items.map(itemCardHtml).join(''):`<p style="grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0;">—</p>`;
+}
+function renderMenu(){
+  const cats=`<button type="button" class="cat-pill ${menuFilter.cat==='all'?'active':''}" data-action="set-cat" data-cat="all">${state.lang==='ar'?'الكل':'All'}</button>`+
+  CATEGORIES.map(c=>`<button type="button" class="cat-pill ${menuFilter.cat===c.id?'active':''}" data-action="set-cat" data-cat="${c.id}">${state.lang==='ar'?c.ar:c.en}</button>`).join('');
+  return `
+  ${navbarHtml()}
+  <div class="wrap page-head">
+    <span class="eyebrow">${state.lang==='ar'?RESTAURANT.nameAr:RESTAURANT.nameEn}</span>
+    <h1>${t('menu')}</h1>
+    <div class="page-sub">${I('seat')} ${t('table')} <strong>${state.table||'—'}</strong> <a href="#" class="link-edit" data-action="open-table-modal">${t('editTable')}</a></div>
+  </div>
+  <div class="wrap">
+    <div class="search-wrap">${I('search')}<input class="search-input" id="search-input" placeholder="${t('search')}" value="${menuFilter.search}"></div>
+    <div class="cat-row" id="cat-row">${cats}</div>
+    <div class="menu-grid" id="menu-grid">${renderMenuGrid()}</div>
+  </div>
+  ${footerHtml()}
+  ${waFloatHtml()}`;
+}
+
+function renderCart(){
+  if(state.cart.length===0){
+    return `${navbarHtml()}<div class="wrap page-head"><span class="eyebrow">${t('cart')}</span><h1>${t('yourCart')}</h1></div>
+    <div class="wrap"><div class="empty-state">${I('bag')}<p>${t('emptyCart')}</p><button type="button" class="btn-gold" style="max-width:240px;margin:18px auto 0;display:block;" data-action="nav" data-path="/menu">${t('backToMenu')}</button></div></div>${footerHtml()}`;
+  }
+  const lines=state.cart.map(c=>`
+  <div class="cart-line">
+    <div><div class="name">${c.ar} <span style="font-weight:400;color:var(--muted)">(${c.size})</span></div><div class="linetotal">${c.price} ${t('currency')} × ${c.qty} = ${c.price*c.qty} ${t('currency')}</div></div>
+    <div style="display:flex;align-items:center;gap:14px;">
+      <div class="qty-box"><button type="button" data-action="cart-minus" data-key="${c.key}">${I('minus')}</button><span>${c.qty}</span><button type="button" data-action="cart-plus" data-key="${c.key}">${I('plus')}</button></div>
+      <button type="button" class="remove-btn" data-action="cart-remove" data-key="${c.key}">${I('trash')} ${t('remove')}</button>
+    </div>
+  </div>`).join('');
+  return `${navbarHtml()}<div class="wrap page-head"><span class="eyebrow">${t('cart')}</span><h1>${t('yourCart')}</h1></div>
+  <div class="wrap"><div class="ticket">${lines}</div><div class="total-strip"><span class="label">${t('total')}</span><span class="amount">${cartTotal()} ${t('currency')}</span></div>
+  <div class="btns-row" style="margin-bottom:70px;"><button type="button" class="btn-outline" data-action="nav" data-path="/menu">${t('backToMenu')}</button><button type="button" class="btn-gold" data-action="nav" data-path="/checkout">${t('checkout')}</button></div></div>${footerHtml()}`;
+}
+
+function renderCheckout(){
+  if(state.cart.length===0)return `${navbarHtml()}<div class="wrap"><div class="empty-state">${I('bag')}<p>${t('emptyCart')}</p><button type="button" class="btn-gold" data-action="nav" data-path="/menu">${t('backToMenu')}</button></div></div>${footerHtml()}`;
+  const lines=state.cart.map(c=>`<div class="summary-row"><span>${c.ar} (${c.size}) × ${c.qty}</span><span>${c.price*c.qty} ${t('currency')}</span></div>`).join('');
+  return `${navbarHtml()}<div class="wrap page-head"><span class="eyebrow">${t('checkout')}</span><h1>${t('checkout')}</h1></div>
+  <div class="wrap" style="max-width:600px;padding-bottom:70px;">
+    <label class="field-label">${t('tableNumber')}</label><input class="input-box" id="checkout-table" type="number" value="${state.table}" style="text-align:center;font-size:22px;font-weight:900;">
+    <label class="field-label">${t('notes')}</label><textarea class="input-box" id="checkout-notes" rows="3" placeholder="${t('notesPlaceholder')}"></textarea>
+    <div class="summary-box">${lines}<div class="summary-row" style="font-weight:900;font-size:16px;"><span>${t('total')}</span><span style="color:var(--gold)">${cartTotal()} ${t('currency')}</span></div></div>
+    <button type="button" class="btn-primary" data-action="send-order" style="padding:17px;font-size:14px;">${t('sendOrder')}</button>
+  </div>${footerHtml()}`;
+}
+
+function renderConfirmation(params){
+  const id=params.get('id');
+  const order=OrderStore.getOrders().find(o=>o.id===id);
+  return `${navbarHtml()}<div class="wrap" style="max-width:480px;text-align:center;padding:70px 24px 90px;">
+    <div class="confirm-icon">${I('check')}</div>
+    <h1 class="h-serif" style="font-size:25px;color:var(--brown-800);margin:0 0 8px;">${t('orderSent')}</h1>
+    <p style="color:var(--muted);font-size:14px;">${t('orderSentSub')}</p>
+    ${order?`<div class="summary-box" style="text-align:${state.lang==='ar'?'right':'left'};">
+      <div class="summary-row"><span>${t('orderNumber')}</span><strong>${order.id}</strong></div>
+      <div class="summary-row"><span>${t('table')}</span><strong>${order.table}</strong></div>
+      <div class="summary-row"><span>${t('total')}</span><strong style="color:var(--gold)">${order.total} ${t('currency')}</strong></div>
+      <div class="summary-row"><span>${t('estTime')}</span><strong>20–30 ${t('minutes')}</strong></div>
+    </div>`:''}
+    <button type="button" class="btn-outline" style="margin-top:28px;width:100%;" data-action="nav" data-path="/menu">${t('backToMenu')}</button>
+  </div>${footerHtml()}`;
+}
+
+function renderCashier(){
+  const authed=sessionStorage.getItem('rk_cashier_auth')==='1';
+  if(!authed){
+    return `<div class="login-screen"><div class="modal-box" style="max-width:360px;">
+      <div class="icon-circle">${I('lock')}</div><h3>${t('cashierLogin')}</h3>
+      <input class="input-box" id="cashier-pass" type="password" placeholder="${t('password')}" style="text-align:center;">
+      <p id="cashier-error" style="color:var(--danger);font-size:12.5px;display:none;margin-bottom:14px;">${t('wrongPass')}</p>
+      <button type="button" class="btn-primary" data-action="cashier-login">${t('login')}</button>
+      <p style="font-size:11px;color:var(--muted);margin-top:16px;">demo password: admin123</p>
+    </div></div>`;
+  }
+  const orders=OrderStore.getOrders().filter(o=>(cashierFilter.status==='all'||o.status===cashierFilter.status)&&(!cashierFilter.table||String(o.table).includes(cashierFilter.table)));
+  const statusOptions=['pending','accepted','preparing','ready','completed','cancelled'];
+  const cards=orders.map(o=>`
+  <div class="order-card">
+    <div class="oc-top"><div><div class="oc-id">${o.id}</div><div class="oc-time">${new Date(o.createdAt).toLocaleTimeString()}</div></div><span class="status-pill st-${o.status}">${t(o.status)}</span></div>
+    <div class="oc-table">${t('table')} ${o.table}</div>
+    <div class="oc-items">${o.items.map(it=>`${it.ar} (${it.size}) × ${it.qty}`).join('<br>')}</div>
+    ${o.notes?`<div class="oc-notes">${o.notes}</div>`:''}
+    <div class="oc-total">${o.total} ${t('currency')}</div>
+    <div>
+      ${o.status==='pending'?`<button type="button" class="action-btn" style="background:var(--info)" data-action="order-status" data-id="${o.id}" data-status="accepted">${t('accept')}</button>`:''}
+      ${o.status==='accepted'?`<button type="button" class="action-btn" style="background:var(--warn)" data-action="order-status" data-id="${o.id}" data-status="preparing">${t('markPreparing')}</button>`:''}
+      ${o.status==='preparing'?`<button type="button" class="action-btn" style="background:var(--ok)" data-action="order-status" data-id="${o.id}" data-status="ready">${t('markReady')}</button>`:''}
+      ${o.status==='ready'?`<button type="button" class="action-btn" style="background:var(--brown-700)" data-action="order-status" data-id="${o.id}" data-status="completed">${t('markCompleted')}</button>`:''}
+      ${!['completed','cancelled'].includes(o.status)?`<button type="button" class="action-btn" style="background:var(--danger)" data-action="order-status" data-id="${o.id}" data-status="cancelled">${t('markCancel')}</button>`:''}
+    </div>
+  </div>`).join('');
+  return `<div class="wrap"><div class="dash-header"><h1>${t('dashboard')}</h1>
+    <div class="nav-actions"><button type="button" class="iconbtn" data-action="toggle-dark">${state.dark?I('sun'):I('moon')}</button><a class="iconbtn" href="#/kitchen" target="_blank">${I('chef')}</a><a class="iconbtn" href="#/admin">${I('gear')}</a><button type="button" class="chip" style="background:var(--danger);color:white;border-color:var(--danger)" data-action="cashier-logout">${t('logout')}</button></div></div>
+    <div class="filters-row"><input class="input-box" style="width:220px;margin:0" id="cashier-search" placeholder="${t('searchTable')}" value="${cashierFilter.table}">
+    <select class="input-box" style="width:190px;margin:0" id="cashier-filter"><option value="all">${t('filterStatus')}</option>${statusOptions.map(s=>`<option value="${s}" ${cashierFilter.status===s?'selected':''}>${t(s)}</option>`).join('')}</select></div>
+    <div id="cashier-orders" class="order-grid">${orders.length?cards:`<p style="grid-column:1/-1;text-align:center;color:var(--muted);padding:60px 0;">${t('noOrders')}</p>`}</div>
+  </div>`;
+}
+
+function renderKitchen(){
+  const orders=OrderStore.getOrders().filter(o=>['pending','accepted','preparing'].includes(o.status));
+  const cards=orders.map(o=>`<div class="k-card st-${o.status}">
+    <div class="k-top"><span class="k-table">${t('table')} ${o.table}</span><span class="k-time">${new Date(o.createdAt).toLocaleTimeString()}</span></div>
+    <div class="k-items">${o.items.map(it=>`${it.ar} (${it.size}) × ${it.qty}`).join('<br>')}</div>
+    ${o.notes?`<div class="k-notes">${o.notes}</div>`:''}
+    <div class="k-status">${t(o.status)}</div>
+  </div>`).join('');
+  return `<div class="kitchen-body"><div class="kitchen-title"><span class="eyebrow">${state.lang==='ar'?RESTAURANT.nameAr:RESTAURANT.nameEn}</span><h1>${t('kitchen')}</h1></div>
+  <div id="kitchen-orders" class="k-grid">${orders.length?cards:`<p style="grid-column:1/-1;text-align:center;color:#7A6A50;font-size:16px;">${t('noOrders')}</p>`}</div></div>`;
+}
+
+function renderAdmin(){
+  const menu=OrderStore.getMenu();
+  const catOptions=CATEGORIES.map(c=>`<option value="${c.id}">${state.lang==='ar'?c.ar:c.en}</option>`).join('');
+  const rows=menu.map(i=>`<div class="admin-item-row" style="${i.available===false?'opacity:.5':''}">
+    <div><div class="name">${state.lang==='ar'?i.ar:i.en}</div><div class="meta">${i.sizes.map(s=>s.label+': '+s.price).join(' · ')}</div></div>
+    <div><button type="button" class="action-btn" style="background:var(--brown-500)" data-action="toggle-available" data-id="${i.id}">${i.available===false?t('available'):t('unavailable')}</button><button type="button" class="action-btn" style="background:var(--danger)" data-action="delete-item" data-id="${i.id}">${I('trash')}</button></div>
+  </div>`).join('');
+  const qrTable=window._qrTable||'1';
+  const qrUrl='https://api.qrserver.com/v1/create-qr-code/?size=180x180&data='+encodeURIComponent(location.origin+location.pathname+'#/menu?table='+qrTable);
+  return `${navbarHtml()}<div class="wrap page-head"><span class="eyebrow">${t('adminMenu')}</span><h1>${t('adminMenu')}</h1></div>
+  <div class="wrap" style="padding-bottom:70px;">
+    <div class="admin-form"><input id="f-ar" placeholder="${t('itemNameAr')}"><input id="f-en" placeholder="${t('itemNameEn')}"><select id="f-cat">${catOptions}</select><input id="f-label" placeholder="${t('sizeLabel')}" value="Regular"><input id="f-price" type="number" placeholder="${t('price')}"><button type="button" class="btn-gold" data-action="add-item">${t('save')}</button></div>
+    <div>${rows}</div>
+    <div class="qr-box"><h3 class="h-serif" style="margin:0 0 4px;color:var(--brown-800)">${t('qrGen')}</h3><input class="input-box" style="max-width:140px;margin:16px auto 6px;text-align:center" id="qr-table-input" type="number" value="${qrTable}"><p style="font-size:13px;color:var(--muted)">${t('table')} ${qrTable}</p><img src="${qrUrl}" alt="QR"></div>
+  </div>${footerHtml()}`;
+}
+
+function render(){
+  document.documentElement.dir=state.lang==='ar'?'rtl':'ltr';
+  document.documentElement.lang=state.lang;
+  document.body.classList.toggle('dark',state.dark);
+  if(pollTimer){clearInterval(pollTimer);pollTimer=null}
+  const {path,params}=getRoute();
+  const qTable=params.get('table');
+  if(qTable&&qTable!==state.table){state.table=qTable;saveState()}
+  const app=document.getElementById('app');
+  if(path==='/')app.innerHTML=renderLanding();
+  else if(path==='/menu')app.innerHTML=renderMenu();
+  else if(path==='/cart')app.innerHTML=renderCart();
+  else if(path==='/checkout')app.innerHTML=renderCheckout();
+  else if(path==='/confirmation')app.innerHTML=renderConfirmation(params);
+  else if(path==='/cashier'){app.innerHTML=renderCashier();pollTimer=setInterval(()=>{if(getRoute().path==='/cashier')refreshCashier()},2500)}
+  else if(path==='/kitchen'){app.innerHTML=renderKitchen();pollTimer=setInterval(()=>{if(getRoute().path==='/kitchen')refreshKitchen()},2000)}
+  else if(path==='/admin')app.innerHTML=renderAdmin();
+  else app.innerHTML=renderLanding();
+}
+function refreshCashier(){
+  const el=document.getElementById('cashier-orders');
+  if(el){const tmp=document.createElement('div');tmp.innerHTML=renderCashier();const src=tmp.querySelector('#cashier-orders');if(src)el.innerHTML=src.innerHTML}
+}
+function refreshKitchen(){
+  const el=document.getElementById('kitchen-orders');
+  if(el){const tmp=document.createElement('div');tmp.innerHTML=renderKitchen();const src=tmp.querySelector('#kitchen-orders');if(src)el.innerHTML=src.innerHTML}
+}
+if(bc){
+  bc.onmessage=()=>{
+    if(getRoute().path==='/cashier')refreshCashier();
+    if(getRoute().path==='/kitchen')refreshKitchen();
+  };
+}
+
+function openTableModal(){
+  document.getElementById('modal-root').innerHTML=`
+  <div class="modal-overlay">
+    <div class="modal-box">
+      <div class="icon-circle">${I('seat')}</div>
+      <h3>${t('enterTable')}</h3>
+      <p>${t('enterTableSub')}</p>
+      <input id="table-modal-input" type="number" placeholder="${t('tablePlaceholder')}" value="${state.table}">
+      <div class="btns-row">
+        <button type="button" class="btn-gold" data-action="confirm-table">${t('confirm')}</button>
+        ${state.table?`<button type="button" class="btn-outline" data-action="close-table-modal">${t('cancel')}</button>`:''}
+      </div>
+    </div>
+  </div>`;
+  setTimeout(()=>{const inp=document.getElementById('table-modal-input');if(inp)inp.focus()},50);
+}
+function closeTableModal(){document.getElementById('modal-root').innerHTML=''}
+
+document.addEventListener('click',function(e){
+  const el=e.target.closest('[data-action]');
+  if(!el)return;
+  const action=el.dataset.action;
+  if(action==='nav')navigate(el.dataset.path);
+  else if(action==='start-order'){if(state.table)navigate('/menu');else{window._afterTable='/menu';openTableModal()}}
+  else if(action==='toggle-lang'){state.lang=state.lang==='ar'?'en':'ar';saveState();render()}
+  else if(action==='toggle-dark'){state.dark=!state.dark;saveState();render()}
+  else if(action==='open-table-modal')openTableModal();
+  else if(action==='close-table-modal')closeTableModal();
+  else if(action==='confirm-table'){
+    const val=document.getElementById('table-modal-input').value.trim();
+    if(!val)return;
+    state.table=val;saveState();closeTableModal();
+    if(window._afterTable){navigate(window._afterTable);window._afterTable=null}else render();
+  }
+  else if(action==='set-cat'){
+    menuFilter.cat=el.dataset.cat;
+    document.querySelectorAll('#cat-row .cat-pill').forEach(p=>p.classList.remove('active'));
+    el.classList.add('active');
+    document.getElementById('menu-grid').innerHTML=renderMenuGrid();
+  }
+  else if(action==='select-size'){
+    const id=el.dataset.id,idx=Number(el.dataset.idx);
+    const ui=getUI(id);ui.sizeIdx=idx;
+    const item=OrderStore.getMenu().find(i=>i.id===id);
+    document.querySelectorAll('#sizes-'+id+' .size-btn').forEach((b,i)=>b.classList.toggle('active',i===idx));
+    document.getElementById('price-'+id).innerHTML=item.sizes[idx].price+'<small>'+t('currency')+'</small>';
+  }
+  else if(action==='qty-plus'){const ui=getUI(el.dataset.id);ui.qty++;document.getElementById('qty-'+el.dataset.id).textContent=ui.qty}
+  else if(action==='qty-minus'){const ui=getUI(el.dataset.id);ui.qty=Math.max(1,ui.qty-1);document.getElementById('qty-'+el.dataset.id).textContent=ui.qty}
+  else if(action==='add-to-cart'){
+    const id=el.dataset.id,ui=getUI(id),item=OrderStore.getMenu().find(i=>i.id===id),size=item.sizes[ui.sizeIdx];
+    addToCart(item,size,ui.qty);ui.qty=1;document.getElementById('qty-'+id).textContent=1;
+    const original=el.innerHTML;el.innerHTML=I('check')+' '+t('addToCart');el.classList.add('added');
+    setTimeout(()=>{el.innerHTML=original;el.classList.remove('added')},1000);
+    document.querySelectorAll('.cart-btn').forEach(b=>b.innerHTML=I('bag')+(cartCount()>0?`<span class="cart-count">${cartCount()}</span>`:''));
+  }
+  else if(action==='cart-plus'){const c=state.cart.find(x=>x.key===el.dataset.key);c.qty++;saveState();render()}
+  else if(action==='cart-minus'){const c=state.cart.find(x=>x.key===el.dataset.key);c.qty=Math.max(1,c.qty-1);saveState();render()}
+  else if(action==='cart-remove'){state.cart=state.cart.filter(x=>x.key!==el.dataset.key);saveState();render()}
+  else if(action==='send-order'){
+    const tableVal=document.getElementById('checkout-table').value.trim();
+    const notes=document.getElementById('checkout-notes').value.trim();
+    if(!tableVal||state.cart.length===0)return;
+    state.table=tableVal;saveState();
+    const order={id:'ORD-'+Date.now().toString().slice(-6),table:tableVal,items:state.cart.slice(),notes,total:cartTotal(),status:'pending',createdAt:Date.now()};
+    OrderStore.addOrder(order);state.cart=[];saveState();navigate('/confirmation?id='+order.id);
+  }
+  else if(action==='cashier-login'){
+    const pass=document.getElementById('cashier-pass').value;
+    if(pass==='admin123'){sessionStorage.setItem('rk_cashier_auth','1');render()}else document.getElementById('cashier-error').style.display='block';
+  }
+  else if(action==='cashier-logout'){sessionStorage.removeItem('rk_cashier_auth');render()}
+  else if(action==='order-status'){OrderStore.updateStatus(el.dataset.id,el.dataset.status);refreshCashier()}
+  else if(action==='toggle-available'){
+    const menu=OrderStore.getMenu().map(i=>i.id===el.dataset.id?Object.assign({},i,{available:i.available===false?true:false}):i);
+    OrderStore.saveMenu(menu);render();
+  }
+  else if(action==='delete-item'){
+    const menu=OrderStore.getMenu().filter(i=>i.id!==el.dataset.id);
+    OrderStore.saveMenu(menu);render();
+  }
+  else if(action==='add-item'){
+    const ar=document.getElementById('f-ar').value.trim();
+    const en=document.getElementById('f-en').value.trim();
+    const cat=document.getElementById('f-cat').value;
+    const label=document.getElementById('f-label').value.trim()||'Regular';
+    const price=Number(document.getElementById('f-price').value);
+    if(!ar||!en||!price)return;
+    const menu=OrderStore.getMenu();
+    menu.push({id:'custom_'+Date.now(),category:cat,ar,en,icon:'bowl',sizes:[{label,price}]});
+    OrderStore.saveMenu(menu);render();
+  }
+});
+document.addEventListener('input',function(e){
+  if(e.target.id==='search-input'){menuFilter.search=e.target.value;document.getElementById('menu-grid').innerHTML=renderMenuGrid()}
+  if(e.target.id==='cashier-search'){cashierFilter.table=e.target.value;refreshCashier()}
+  if(e.target.id==='qr-table-input'){window._qrTable=e.target.value||'1';render()}
+});
+document.addEventListener('change',function(e){
+  if(e.target.id==='cashier-filter'){cashierFilter.status=e.target.value;refreshCashier()}
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Enter'&&e.target.id==='table-modal-input'){
+    const btn=document.querySelector('[data-action="confirm-table"]');
+    if(btn)btn.click();
+  }
+});
+</script>
+</body>
+</html>
